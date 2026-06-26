@@ -1,0 +1,14 @@
+{
+  "run_id": "train_v1",
+  "date": "2026-06-26T14:53:32",
+  "epochs": 30,
+  "class_map50": {
+    "0": 0.0,
+    "1": 0.0,
+    "forklift": 0.822342,
+    "helmet": 0.205247,
+    "high-visibility-jacket": 0.235578,
+    "person": 0.755263
+  },
+  "best_pt_path": "C:/yolo_project/models/runs/forklift_helmet/train_v1/weights/best.pt"
+}

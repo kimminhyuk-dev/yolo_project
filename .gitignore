@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Datasets: keep only dataset metadata files
+datasets/**
+!datasets/
+!datasets/**/
+!datasets/**/data.yaml
+*.cache
+
+# Model weights and training outputs
+models/
+outputs/
+runs/
+*.pt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local agent/tooling state
+.agents/
+.codex/

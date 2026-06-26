@@ -1,0 +1,13 @@
+train: C:/yolo_project/datasets/forklift_helmet/train/images
+val: C:/yolo_project/datasets/forklift_helmet/valid/images
+test: C:/yolo_project/datasets/forklift_helmet/test/images
+
+nc: 6
+names: ['0', '1', 'forklift', 'helmet', 'high-visibility-jacket', 'person']
+
+roboflow:
+  workspace: -479zv
+  project: person-forklift-n9imb-jfkb9
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/-479zv/person-forklift-n9imb-jfkb9/dataset/dataset

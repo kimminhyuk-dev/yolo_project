@@ -1,0 +1,17 @@
+# train: ../train/images
+train: C:/yolo_project/datasets/helmet_ppe/train/images
+# val: ../valid/images
+val: C:/yolo_project/datasets/helmet_ppe/valid/images
+# test: ../test/images
+test: C:/yolo_project/datasets/helmet_ppe/test/images
+
+nc: 5
+names: ["helmet", "no-helmet", "no-vest", "person", "vest"]
+
+# 데이터의 출처
+# roboflow:
+#   workspace: aiedgestudio
+#   project: construction-ww8fb
+#   version: 4
+#   license: CC BY 4.0
+#   url: https://universe.roboflow.com/aiedgestudio/construction-ww8fb/dataset/4
